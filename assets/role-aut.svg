@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 120" width="580" height="120">
+  <rect width="580" height="120" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="18" width="4" height="84" rx="2" fill="#06B6D4"/>
+  <text x="26" y="42" font-family="Consolas, Monaco, monospace" font-size="12" fill="#22D3EE" letter-spacing="1">
+    EDUCATION
+  </text>
+  <text x="26" y="70" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">
+    B.Sc. Electrical Engineering
+  </text>
+  <text x="26" y="96" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">
+    Amirkabir University of Technology (Tehran Polytechnic)
+  </text>
+</svg>

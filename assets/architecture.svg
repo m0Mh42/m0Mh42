@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185">
+  <rect width="1200" height="185" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="32" y="34" font-family="Consolas, Monaco, monospace" font-size="13" fill="#94A3B8" letter-spacing="1.2">
+    ENGINEERING ARCHITECTURE — SILICON TO SYSTEMS
+  </text>
+
+  <!-- Box 1: Hardware & Silicon -->
+  <rect x="32" y="54" width="250" height="104" rx="10" fill="#111827" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="50" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#22D3EE">1. Hardware &amp; MCU</text>
+  <text x="50" y="108" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">STM32 · GD32F303 · AVR</text>
+  <text x="50" y="130" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">ADC · PWM · Relays · NRF24</text>
+
+  <path d="M 288 106 H 322" stroke="#06B6D4" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Box 2: Firmware & Protocols -->
+  <rect x="328" y="54" width="250" height="104" rx="10" fill="#111827" stroke="#22D3EE" stroke-width="1.2"/>
+  <text x="346" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#22D3EE">2. Firmware &amp; Fieldbus</text>
+  <text x="346" y="108" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">Bare-Metal C / C++</text>
+  <text x="346" y="130" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">Modbus RTU · RS-485 · RF</text>
+
+  <path d="M 584 106 H 618" stroke="#22D3EE" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Box 3: Systems & Vision -->
+  <rect x="624" y="54" width="250" height="104" rx="10" fill="#111827" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="642" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#FBBF24">3. Systems &amp; Vision</text>
+  <text x="642" y="108" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">Linux · X11 · OpenCV</text>
+  <text x="642" y="130" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">Virtual CPU · Crypto · Qt5</text>
+
+  <path d="M 880 106 H 914" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Box 4: Apps & Tooling -->
+  <rect x="920" y="54" width="248" height="104" rx="10" fill="#111827" stroke="#10B981" stroke-width="1.2"/>
+  <text x="938" y="82" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700" fill="#34D399">4. Apps &amp; Tooling</text>
+  <text x="938" y="108" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">Kotlin (Android) · PyQt5</text>
+  <text x="938" y="130" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">Oscilloscopes · Testbenches</text>
+</svg>
